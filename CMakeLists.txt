@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.30.0)
+cmake_minimum_required(VERSION 3.27.0)
 project(QuantumChess LANGUAGES CXX)
 set(CMAKE_BUILD_TYPE Debug)
 
